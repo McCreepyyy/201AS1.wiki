@@ -1,4 +1,4 @@
-![Reference Cover Image](https://cdn.discordapp.com/attachments/899429672641773598/1217651676518027274/pixlr-image-generator-65f253e1879d989abc488f9a-removebg-preview.png?ex=6604cd7e&is=65f2587e&hm=e1036600185096ef985b40a84155b6989d63d602e745b56a6f399f8d954c78cf&)
+![Reference Cover Image](https://cdn.discordapp.com/attachments/1217658760521056329/1217658810110578739/reference_image.png?ex=6604d423&is=65f25f23&hm=877d80955a8590fc7ab377a881184cde5ecb56b13514e2c4ffe666710433fa9b&)
 
 
 **[Project Name]**
